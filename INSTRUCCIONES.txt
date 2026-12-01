@@ -1,0 +1,13 @@
+ACTUALIZACION WEB FARMACIA MEAURIO
+
+1. En GitHub, dentro del repositorio farmacia-meaurio.web, subir meaurio-mejoras.js en la carpeta principal (al lado de index.html).
+2. Subir frente-nuevo.png DENTRO de la carpeta assets.
+3. Abrir index.html en GitHub, pulsar el lapiz (Edit), ir al final del archivo y justo ANTES de </body> pegar:
+<script src="meaurio-mejoras.js"></script>
+4. Guardar con Commit changes. Render publicara la actualizacion automaticamente.
+5. Recargar la pagina con Ctrl+F5.
+
+La mejora incluye: WhatsApp flotante al 11 5585-0918, enlaces a Google Maps, logo mas grande, fondo negro puro y foto de frente nueva.
+
+NOTA: La ubicacion de Maps usa busqueda por nombre y direccion; verificar que lleve a la ficha correcta antes de difundir.
+NOTA: No se modifican los precios ni el sistema de pedidos. El numero WhatsApp fue confirmado por Mauricio.
